@@ -86,7 +86,7 @@ Las **integraciones** apuntan a los servicios por su **nombre de contenedor** (`
 | Ajuste | Valor |
 |---|---|
 | Diseño base | Breakpoint **1200 px**, **14 columnas**, sin barras laterales |
-| Tema | "Aurora / glass" en *Custom CSS* (~8 KB): fondo con degradados y tarjetas translúcidas |
+| Tema | Desde el 2-dic, [Synthwave Minimal](#estética-synthwave-minimal-2-dic) en *Custom CSS*; antes, "Aurora / glass" (~8 KB): fondo con degradados y tarjetas translúcidas |
 
 #### Cómo está ahora (3-nov)
 
@@ -172,6 +172,23 @@ Los widgets de descargas que trae Homarr son pequeños y dan poca información, 
 - Antes de instalarlos, los probé contra **servidores simulados** de los dos clientes y revisé el resultado con capturas hechas con Chromium.
 
 Más detalle del servicio en [Avisos y paneles propios](06-avisos-y-paneles.md).
+
+## Estética Synthwave Minimal (2-dic)
+
+El 2 de diciembre cambié el aspecto del tablero para que combine con el de mi ordenador: **minimal, oscuro y techy, con un único acento magenta neón**. Sustituye al tema «aurora / glass» de octubre.
+
+| Elemento | Valor |
+|---|---|
+| Fondo | casi negro violáceo, con una imagen **synthwave** (rejilla en perspectiva y sol con franjas) subida al propio Homarr |
+| Tarjetas | translúcidas, con borde de 1 px y radio pequeño |
+| Color principal | magenta neón |
+| Color secundario | cian, para enlaces e información |
+| Tipografía | **JetBrains Mono** en todo; títulos en mayúsculas con las letras espaciadas |
+
+- **Dónde vive:** los dos colores y el radio se cambian desde los ajustes del tema de Homarr (nada de tocar contenedores), el fondo se sube como imagen del propio Homarr y el resto es el *Custom CSS* del tablero, que sustituye entero al de «aurora».
+- **Volver atrás es fácil:** el CSS anterior queda guardado en un archivo aparte y, antes de tocar nada, hice copia de la base de datos de Homarr. Al ser solo CSS y ajustes del tema, no hay que reconstruir ni reiniciar nada.
+- **Una sola referencia de estilo:** la paleta, la tipografía y las reglas (bordes de 1 px, brillo sutil solo en el acento, botones que se rellenan al pasar el ratón) están escritas en un documento de estética, para que los paneles propios y cualquier página nueva salgan con la misma cara.
+- **encenderr** (el servicio que enciende el PC) ya nace con este estilo y está en el tablero: una app en la lista y un iFrame al final de cada vista.
 
 ## Lo que aprendí montándolo
 

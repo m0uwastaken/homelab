@@ -18,6 +18,7 @@ Quiero que el homelab se vigile y se avise solo, y que la IA piense **solo cuand
 ## Qué hay hecho
 
 - **Vigía sin IA (0 tokens):** scripts de bash lanzados por temporizadores de systemd cada 5 minutos. Mira contenedores caídos o reiniciándose, servicios que no responden, discos llenos, montajes y que las copias de cada noche hayan salido bien. Avisa al móvil por ntfy una vez al abrirse un problema y otra al resolverse, con un resumen diario.
+- **Aviso de «montaje tapado» (27-nov):** tras un reinicio, Docker arrancó los contenedores un minuto antes de que se montara el disco de datos y once de ellos vieron la carpeta vacía de debajo del montaje (todo «Missing Files» en el cliente de torrents). Los avisos genéricos de aquel día no decían la causa, así que el vigía compara ahora la hora del montaje con la de arranque de cada contenedor y avisa con **cuántos ven el disco vacío y la orden exacta para reiniciarlos**.
 - **Vigilancia del pipeline de descargas:** consulta los gestores de series y películas, los indexadores y los clientes de descarga, y avisa de atascos, bucles de descarga, indexadores caídos y descargas paradas. Hay también un panel de solo lectura.
 - **Subagentes:** uno lee logs y devuelve un resumen corto, otro hace una revisión de salud en solo lectura y otro valora el pipeline de descargas.
 - **Supervisor (apagado de momento):** cuando un problema sigue abierto, puede lanzar a Claude para que lo **diagnostique** y deje un informe. Nunca cambia nada: el arreglo lo decido yo, a mano.
