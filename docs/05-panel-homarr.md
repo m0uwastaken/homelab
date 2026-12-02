@@ -185,6 +185,10 @@ El 2 de diciembre cambié el aspecto del tablero para que combine con el de mi o
 | Color secundario | cian, para enlaces e información |
 | Tipografía | **JetBrains Mono** en todo; títulos en mayúsculas con las letras espaciadas |
 
+![Tablero de Homarr con la estética Synthwave Minimal, 2 de diciembre](../images/homarr-synthwave.png)
+
+*El tablero tras el cambio. Nombres de indexadores y trackers y títulos de descargas, difuminados.*
+
 - **Dónde vive:** los dos colores y el radio se cambian desde los ajustes del tema de Homarr (nada de tocar contenedores), el fondo se sube como imagen del propio Homarr y el resto es el *Custom CSS* del tablero, que sustituye entero al de «aurora».
 - **Volver atrás es fácil:** el CSS anterior queda guardado en un archivo aparte y, antes de tocar nada, hice copia de la base de datos de Homarr. Al ser solo CSS y ajustes del tema, no hay que reconstruir ni reiniciar nada.
 - **Una sola referencia de estilo:** la paleta, la tipografía y las reglas (bordes de 1 px, brillo sutil solo en el acento, botones que se rellenan al pasar el ratón) están escritas en un documento de estética, para que los paneles propios y cualquier página nueva salgan con la misma cara.

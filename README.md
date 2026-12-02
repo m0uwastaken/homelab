@@ -25,6 +25,8 @@ Documentación de mi homelab: un servidor en casa, montado en buena parte con ha
 > - Y una lección de infraestructura: tras un reinicio, **Docker arrancó antes de montarse el disco de datos** y once contenedores vieron la carpeta vacía; el vigía ya detecta esa situación.
 > - Más en el [registro de cambios](CHANGELOG.md#26-de-noviembre--2-de-diciembre-de-2026-duberr-aprende-a-buscar-solo-homarr-estrena-estética-y-el-pc-se-enciende-desde-el-panel) y en [Homarr](docs/05-panel-homarr.md#estética-synthwave-minimal-2-dic).
 
+<p align="center"><a href="docs/05-panel-homarr.md#estética-synthwave-minimal-2-dic"><img src="images/homarr-synthwave.png" alt="Homarr con la estética Synthwave Minimal" width="640"></a><br><sub>El tablero de Homarr con la nueva estética (2 de diciembre). Los nombres de indexadores y trackers y los títulos de las descargas están difuminados.</sub></p>
+
 > **Novedades (17–19 de noviembre de 2026).** **moubot, el chat del homelab, ahora piensa con IA gratuita y consulta por su cuenta.**
 > - Un servicio nuevo, **FreeLLMAPI**, junta los niveles gratuitos de Groq, Google, NVIDIA y OpenRouter en una sola API, con relevo automático.
 > - moubot consulta el estado, los logs y **mi propia documentación** (indexada en el servidor), recuerda las conversaciones y elige solo el modo según lo que le pidas: consultar, leer archivos, razonar o hacer un cambio.
