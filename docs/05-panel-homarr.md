@@ -4,9 +4,9 @@
 
 Desde el **26 de octubre de 2026**, **Homarr** (v2) es la página de inicio del homelab: un único tablero desde el que veo el estado de todo y salto a cualquier servicio. Sustituye a **Homepage**, que usé hasta entonces y que quedó **retirado el 31 de octubre** (ver [Cómo era antes](#cómo-era-antes-homepage)).
 
-![Tablero de Homarr en el PC, 29 de diciembre](../images/homarr-synthwave.png)
+![Tablero de Homarr en el PC, 2 de diciembre](../images/homarr-synthwave.png)
 
-*El tablero el 29 de diciembre, con la [estética Synthwave Minimal](#estética-synthwave-minimal-2-dic). Está recortado: a la derecha quedan los paneles de descargas y las reproducciones en curso. Los nombres de los aparatos, los avisos y las IPs están tapados.*
+*El tablero el 2 de diciembre, con la [estética Synthwave Minimal](#estética-synthwave-minimal-2-dic). Los nombres de los aparatos, los avisos, los indexadores y las descargas están tapados.*
 
 ## Por qué el cambio
 

@@ -10,7 +10,7 @@ Desde una página de `docs/`, la ruta lleva `../` delante, por ejemplo `../image
 
 | Archivo | Qué es | Dónde se usa |
 |---|---|---|
-| `homarr-synthwave.png` | Tablero de Homarr (29-dic), recortado sin los paneles de descargas | README y `docs/05-panel-homarr.md` |
+| `homarr-synthwave.png` | Tablero de Homarr completo (2-dic), con los datos privados tapados | README y `docs/05-panel-homarr.md` |
 | `homarr-escritorio.png` | Tablero de Homarr con el tema anterior (3-nov) | `docs/05-panel-homarr.md` |
 | `encenderr.png` | Panel de encenderr (29-dic) | `docs/05-panel-homarr.md` |
 | `duberr-biblioteca.jpg` | Biblioteca de duberr (29-dic), con los títulos tapados | README y `docs/15-servicios-propios.md` |
