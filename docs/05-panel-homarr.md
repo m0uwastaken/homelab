@@ -4,9 +4,9 @@
 
 Desde el **26 de octubre de 2026**, **Homarr** (v2) es la página de inicio del homelab: un único tablero desde el que veo el estado de todo y salto a cualquier servicio. Sustituye a **Homepage**, que usé hasta entonces y que quedó **retirado el 31 de octubre** (ver [Cómo era antes](#cómo-era-antes-homepage)).
 
-![Tablero de Homarr en el PC, 3 de noviembre](../images/homarr-escritorio.png)
+![Tablero de Homarr en el PC, 29 de diciembre](../images/homarr-synthwave.png)
 
-*El tablero el 3 de noviembre. Las alertas de seguridad que se ven las provoqué yo, lanzando escáneres web contra mi propio dominio para probar [CrowdSec](03-acceso-remoto-y-seguridad.md#consola-web-y-prueba-con-un-escáner-3-nov). Los nombres de proveedores, indexadores y descargas están tapados.*
+*El tablero el 29 de diciembre, con la [estética Synthwave Minimal](#estética-synthwave-minimal-2-dic). Está recortado: a la derecha quedan los paneles de descargas y las reproducciones en curso. Los nombres de los aparatos, los avisos y las IPs están tapados.*
 
 ## Por qué el cambio
 
@@ -185,14 +185,18 @@ El 2 de diciembre cambié el aspecto del tablero para que combine con el de mi o
 | Color secundario | cian, para enlaces e información |
 | Tipografía | **JetBrains Mono** en todo; títulos en mayúsculas con las letras espaciadas |
 
-![Tablero de Homarr con la estética Synthwave Minimal, 2 de diciembre](../images/homarr-synthwave.png)
+El resultado es la [captura del principio](#panel-principal-homarr). Así era antes, con el tema «aurora / glass»:
 
-*El tablero tras el cambio. Nombres de indexadores y trackers y títulos de descargas, difuminados.*
+![Tablero de Homarr con el tema anterior, 3 de noviembre](../images/homarr-escritorio.png)
+
+*El tablero el 3 de noviembre. Las alertas de seguridad las provoqué yo, lanzando escáneres web contra mi propio dominio para probar [CrowdSec](03-acceso-remoto-y-seguridad.md#consola-web-y-prueba-con-un-escáner-3-nov).*
 
 - **Dónde vive:** los dos colores y el radio se cambian desde los ajustes del tema de Homarr (nada de tocar contenedores), el fondo se sube como imagen del propio Homarr y el resto es el *Custom CSS* del tablero, que sustituye entero al de «aurora».
 - **Volver atrás es fácil:** el CSS anterior queda guardado en un archivo aparte y, antes de tocar nada, hice copia de la base de datos de Homarr. Al ser solo CSS y ajustes del tema, no hay que reconstruir ni reiniciar nada.
 - **Una sola referencia de estilo:** la paleta, la tipografía y las reglas (bordes de 1 px, brillo sutil solo en el acento, botones que se rellenan al pasar el ratón) están escritas en un documento de estética, para que los paneles propios y cualquier página nueva salgan con la misma cara.
 - **encenderr** (el servicio que enciende el PC) ya nace con este estilo y está en el tablero: una app en la lista y un iFrame al final de cada vista.
+
+<p align="center"><img src="../images/encenderr.png" alt="Panel de encenderr: estado del PC y botón de encendido" width="420"></p>
 
 ## Lo que aprendí montándolo
 
@@ -223,8 +227,6 @@ Del inicio del proyecto hasta el 26 de octubre, el panel era **Homepage** ("hub"
 - Configuración en YAML dentro de la carpeta `hub/`.
 - Un widget por servicio, con las claves de API en `hub/.env` como variables `HOMEPAGE_VAR_*`.
 - La página **"Actividad"** del servicio de avisos, incrustada con `?embed=1`.
-
-<!-- 📸 Captura del panel Homepage (antes): images/hub.png -->
 
 **Retirado el 31 de octubre**, ya en el servidor nuevo: se quitó su servicio del compose (y del kit de mudanza) y se aplicó con `docker compose up -d --remove-orphans`. Nada dependía del contenedor: los avisos y los paneles leen las mismas variables `HOMEPAGE_VAR_*` del `.env`, que se quedan con ese nombre. Su configuración se conserva en `hub/homepage/` por si algún día quiero volver.
 

@@ -4,6 +4,15 @@
 
 Cómo ha ido evolucionando el homelab, de lo más reciente a lo más antiguo. Las versiones anteriores de cada parte siguen descritas aquí aunque ya se hayan sustituido.
 
+## 3–26 de diciembre de 2026: arranque en orden y avisos con prioridad
+
+- **Docker espera a los discos** (3-dic). Es el arreglo de fondo de lo que pasó el 27 de noviembre: un añadido a `docker.service` (`Wants` y `After` sobre los montajes) hace que los contenedores no arranquen antes que el disco de datos.
+- **Cambio de NVMe** (9-dic). El disco rápido pasa a ser un NVMe de 128 GB. Como es pequeño, la carpeta temporal de las descargas se va al disco grande. Beszel vigila su desgaste, porque es un disco muy usado.
+- **duberr daba por fallidos torrents que sí habían entrado** (18-dic). qBittorrent 5.2 responde con JSON al añadir un torrent, y no con el `Ok.` de antes. Corregido.
+- **El filtro por país admite varios países** (22-dic). El script que genera la configuración de Caddy trabaja ahora con una lista, no solo con España.
+- **Panel de avisos con prioridades** (24-dic). Sustituye al widget de notificaciones de Homarr: cada aviso lleva un color según su prioridad y los críticos se quedan fijados arriba hasta marcarlos como vistos.
+- **Vigilante de versiones** (26-dic). Un script sin IA mira cada hora si hay versiones nuevas de los proyectos que sigo y avisa al móvil. Solo lee: no descarga ni instala nada.
+
 ## 26 de noviembre – 2 de diciembre de 2026: duberr aprende a buscar solo, Homarr estrena estética y el PC se enciende desde el panel
 
 - **duberr, que ahora busca el castellano él solo y hasta agotar todas las fuentes** (1-dic). Hasta ahora, si Sonarr no encontraba un episodio con castellano, el episodio se quedaba esperando. Ahora un hilo propio, que no frena las mezclas, lo persigue:
@@ -16,9 +25,14 @@ Cómo ha ido evolucionando el homelab, de lo más reciente a lo más antiguo. La
 - **duberr, vídeos «duales» sin etiquetas** (1-dic). Algunos AVI traen dos pistas de audio sin decir cuál es cuál. Ahora compara cada pista con el original del episodio, en ventanas de 5 segundos: el original sale idéntico en un 95–99 % y el doblaje en un 0–5 %, así que se queda con el doblaje. Si no está claro, no guarda nada.
 - **Homarr con la estética del PC** (2-dic). Tablero, fondo y tarjetas pasan al estilo **Synthwave Minimal** que usa mi ordenador: acento magenta neón, secundario cian, tipografía monoespaciada y mayúsculas espaciadas en los títulos. Todo el cambio vive en el *Custom CSS* del propio tablero y en los dos colores y el radio del tema; el CSS anterior («aurora») queda guardado para volver atrás. Más en [Homarr](docs/05-panel-homarr.md#estética-synthwave-minimal-2-dic).
 - **encenderr, un servicio nuevo para encender el PC desde el panel** (2-dic). Un botón envía el paquete de Wake-on-LAN, avisa al móvil cuando el ordenador responde (o si no ha arrancado en tres minutos) y, ya encendido, puede abrir Claude en él. Un pequeño agente en el PC, sin puertos abiertos, comunica con el servidor por latidos. Solo LAN y Tailscale, y está integrado en Homarr.
-- **Docker arrancaba antes que el disco de datos** (27-nov). Tras un reinicio, once contenedores vieron la carpeta de datos vacía (la de debajo del montaje, porque el disco tardó un minuto más en montarse): qBittorrent con todo en «Missing Files», Sonarr y Radarr con «Missing root folder». No se perdió nada y se arregló reiniciando esos contenedores. **El vigía ahora detecta esta situación concreta** y avisa con la orden exacta de reinicio. Pendiente: que Docker espere al montaje.
+- **Docker arrancaba antes que el disco de datos** (27-nov). Tras un reinicio, once contenedores vieron la carpeta de datos vacía (la de debajo del montaje, porque el disco tardó un minuto más en montarse): qBittorrent con todo en «Missing Files», Sonarr y Radarr con «Missing root folder». No se perdió nada y se arregló reiniciando esos contenedores. **El vigía ahora detecta esta situación concreta** y avisa con la orden exacta de reinicio. Que Docker espere al montaje quedó resuelto el 3 de diciembre.
 - **Un vídeo que iba a otra velocidad** (26-nov). Dos episodios de un MKV de origen venían marcados a 23,976 fps cuando eran de 29,97: el vídeo duraba 51:47 y el audio 41:26. Se reempaquetaron **sin recodificar** con `mkvmerge` fijando la duración de fotograma. Para encontrar casos así: comparar la última marca de tiempo del vídeo y la del audio con `ffprobe`.
 - **Una serie entera, episodio a episodio** (26-nov). 38 episodios con imagen Bluray, castellano, inglés, latino etiquetado y subtítulos, mezclados con duberr y comprobados uno a uno. Me dejó lecciones útiles para duberr (qué hacer con un doblaje que va por escalones y con lo que ya se ha sembrado en un tracker).
+
+## 23 de noviembre de 2026: disco de datos de 10 TB
+
+- **La biblioteca se muda** del Toshiba de 1 TB a un WD Elements de 10 TB. La copia se hizo por USB y el mismo día pasó a SATA, en el hueco del anterior. El Toshiba queda guardado, intacto, por si acaso.
+- **Los discos, por su identificador:** las letras (`sda`, `sdb`…) cambian al reiniciar, así que Beszel los busca ahora por `by-id`.
 
 ## 17–19 de noviembre de 2026: moubot crece, IA gratuita y Jackett arreglado
 

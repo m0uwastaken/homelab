@@ -74,13 +74,16 @@ Detalles del montaje de prueba: el NZBGet nativo usaba otro puerto (el 6789 lo t
 
 | Disco | Papel | Punto de montaje |
 |---|---|---|
-| SSD Crucial MX500 500 GB | Sistema, configuraciones y carpeta temporal de descargas | `/` y `/srv/rapido` |
-| HDD Toshiba DT01ACA100 1 TB (CMR), por SATA | Datos: biblioteca, descargas, fotos y archivos (hardlinks) | `/srv/data` |
+| SSD Crucial MX500 500 GB | Sistema y configuraciones | `/` |
+| SSD NVMe FORESEE 128 GB | Bases de datos de Immich y Nextcloud, y registros de Caddy | `/srv/rapido` |
+| HDD WD Elements 10 TB, por SATA | Datos: biblioteca, descargas, fotos y archivos (hardlinks) | `/srv/data` |
 | HDD WD WD10EZEX 1 TB, por USB | Copias diarias de configuraciones, fotos y archivos | `/srv/copias` |
 
-La carpeta temporal de las descargas por Usenet va en el SSD para que los HDD no sufran las escrituras desordenadas de muchas piezas a la vez.
+**Cambio de disco de datos (23-nov):** el Toshiba de 1 TB se quedó pequeño y lo sustituye un WD Elements de 10 TB. Copié los datos por USB y después lo pasé a SATA, en el hueco del Toshiba. Como se monta por etiqueta, no hubo que cambiar ninguna ruta.
 
-**Montaje definitivo (31-oct):** SSD en la bahía óptica con un adaptador (*caddy*), HDD de datos en la bahía de 3,5" por SATA y el disco de copias por USB 3, con alimentación propia y montado con `nofail` para que el servidor arranque aunque no esté. El disco de datos se había formateado mientras iba por USB; al estar montado por etiqueta, pasarlo a SATA no exigió reformatear.
+**Carpeta temporal de Usenet (9-dic):** estuvo en el SSD para ahorrar a los HDD las escrituras desordenadas de muchas piezas a la vez. Al pasar a un NVMe de solo 128 GB la moví al disco grande, para que una descarga no lo llene.
+
+**Montaje inicial (31-oct):** SSD en la bahía óptica con un adaptador (*caddy*), HDD de datos en la bahía de 3,5" por SATA y el disco de copias por USB 3, con alimentación propia y montado con `nofail` para que el servidor arranque aunque no esté. El disco de datos se había formateado mientras iba por USB; al estar montado por etiqueta, pasarlo a SATA no exigió reformatear.
 
 **Ocupación (2-nov):** datos 396 GB de 916 (biblioteca 342 GB, fotos 11 GB); sistema 34 GB de 457; copias 4 GB de 916.
 
@@ -88,7 +91,7 @@ El disco de copias ha dado problemas de conexión USB: ver [Copias de seguridad]
 
 ## Salud de los discos
 
-Revisados con SMART (CrystalDiskInfo, por USB) antes de decidir nada:
+Los tres discos de la mudanza, revisados con SMART (CrystalDiskInfo, por USB) antes de decidir nada:
 
 | Disco | Resultado |
 |---|---|

@@ -6,7 +6,7 @@ Desde el **29 de octubre de 2026**, todo el homelab **menos Jellyfin** se usa de
 
 | Puerta | Qué entra por ella | Quién puede usarla |
 |---|---|---|
-| **Pública**: Caddy en el 443 | Solo Jellyfin | Cualquiera desde España, con usuario de Jellyfin. Ver [Acceso remoto y seguridad](03-acceso-remoto-y-seguridad.md) |
+| **Pública**: Caddy en el 443 | Solo Jellyfin | Cualquiera desde los países permitidos, con usuario de Jellyfin. Ver [Acceso remoto y seguridad](03-acceso-remoto-y-seguridad.md) |
 | **Privada**: Tailscale | Todo lo demás: Homarr, gestores, clientes de descarga, Beszel, Home Assistant… | Solo mis aparatos (y los que yo comparta) con Tailscale encendido |
 
 ```mermaid
@@ -15,7 +15,7 @@ flowchart LR
         TV["Familia<br/>(app de Jellyfin)"]
         MOV["Mi móvil / portátil<br/>con Tailscale"]
     end
-    TV -->|"HTTPS 443<br/>solo España"| CADDY["Caddy"] --> JF["Jellyfin"]
+    TV -->|"HTTPS 443<br/>filtro por país"| CADDY["Caddy"] --> JF["Jellyfin"]
     MOV -->|"WireGuard<br/>(Tailscale)"| TS["Tailscale en el host<br/>nombre «homelab»"]
     TS --> APPS["Homarr · gestores · descargas<br/>Beszel · Home Assistant · …"]
     X["Resto de internet"] -.->|"sin puertos abiertos"| APPS

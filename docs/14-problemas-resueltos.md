@@ -169,7 +169,7 @@ Registro de fallos que han ido apareciendo, con su causa real y cómo se resolvi
 
 ### El router del operador no deja repartir AdGuard
 - **Causa:** ni el DNS que reparte por DHCP ni el suyo propio se pueden cambiar.
-- **Solución provisional:** DNS a mano en cada aparato (con el router de reserva en el PC; sin reserva en iOS, que consulta todos a la vez). La definitiva, con un router propio. Ver [AdGuard Home](11-dns-adguard-home.md).
+- **Solución provisional:** DNS a mano en cada aparato (con el router de reserva en el PC; sin reserva en iOS, que consulta todos a la vez). **Definitiva (19-nov):** apagar el DHCP del router y que lo reparta AdGuard. Ver [AdGuard Home](11-dns-adguard-home.md).
 
 ## Avisos
 

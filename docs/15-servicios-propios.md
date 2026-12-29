@@ -43,7 +43,7 @@ Son imágenes propias, construidas en el servidor, y están en el panel de Homar
 - **AVI «duales» sin etiquetas (1-dic):** cuando un archivo trae dos pistas sin decir cuál es el doblaje, duberr compara cada una con el original del episodio en ventanas de 5 segundos (el original sale ~95–99 % idéntico; el doblaje, ~0–5 %) y guarda el doblaje. Si no está claro, no guarda nada.
 
 <p align="center"><img src="../images/duberr-biblioteca.jpg" alt="Biblioteca de duberr" width="640"></p>
-<p align="center"><sub>La biblioteca de duberr: por cada serie, cuántos episodios tienen castellano, cuántos están en la mejor calidad y cuántos ya están mezclados, con un cuadrito por episodio.</sub></p>
+<p align="center"><sub>La biblioteca de duberr: por cada serie, cuántos episodios tienen castellano, cuántos están en la mejor calidad y cuántos ya están mezclados, con un cuadrito por episodio. Los títulos están tapados.</sub></p>
 
 <p align="center"><img src="../images/duberr-ajustes.jpg" alt="Ajustes de sincronización y mezcla en duberr" width="640"></p>
 <p align="center"><sub>Los ajustes de duberr: cuánto exigir para dar la sincronía por buena, cómo detectar la velocidad del castellano y qué hacer con las escenas que no existen en castellano. Cada serie o episodio puede cambiarlos en su ficha.</sub></p>

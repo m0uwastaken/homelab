@@ -10,7 +10,13 @@ Desde una página de `docs/`, la ruta lleva `../` delante, por ejemplo `../image
 
 | Archivo | Qué es | Dónde se usa |
 |---|---|---|
-| `homarr-escritorio.png` | Tablero de Homarr en el PC (3-nov, con el panel de CrowdSec) | README y `docs/05-panel-homarr.md` |
+| `homarr-synthwave.png` | Tablero de Homarr (29-dic), recortado sin los paneles de descargas | README y `docs/05-panel-homarr.md` |
+| `homarr-escritorio.png` | Tablero de Homarr con el tema anterior (3-nov) | `docs/05-panel-homarr.md` |
+| `encenderr.png` | Panel de encenderr (29-dic) | `docs/05-panel-homarr.md` |
+| `duberr-biblioteca.jpg` | Biblioteca de duberr (29-dic), con los títulos tapados | README y `docs/15-servicios-propios.md` |
+| `duberr-ajustes.jpg` | Ajustes de duberr | `docs/15-servicios-propios.md` |
+| `subrr-serie.jpg` | Ficha de una serie en subrr | README y `docs/15-servicios-propios.md` |
+| `subrr-motores.jpg` | Motores de traducción de subrr | `docs/15-servicios-propios.md` |
 | `homarr-torrents.png` · `homarr-nzb.png` | Los dos paneles de descargas propios | `docs/05-panel-homarr.md` |
 | `homarr-alertas.png` | Alertas de Beszel en Homarr | `docs/07-monitorizacion-beszel.md` |
 | `beszel.png` | Beszel: el servidor en la última hora | `docs/07-monitorizacion-beszel.md` |
@@ -19,7 +25,7 @@ Desde una página de `docs/`, la ruta lleva `../` delante, por ejemplo `../image
 | `nzbget-velocidad.png` | NZBGet a 771 Mb/s en el servidor | `docs/08-servidor-nuevo.md` |
 | `optiplex-interior.jpg` | El OptiPlex por dentro | README y `docs/08-servidor-nuevo.md` |
 | `immich.png` | Álbumes de Immich | `docs/13-fotos-y-archivos.md` |
-| `jellyfin-login.png` | Inicio de sesión de Jellyfin con los usuarios ocultos | `docs/02-reproduccion-multimedia.md` |
+| `jellyfin-login.png` | Inicio de sesión de Jellyfin con los usuarios ocultos | README y `docs/02-reproduccion-multimedia.md` |
 | `crowdsec-escaneo.png` | Escáner de URLs externo contra mi dominio (dominio tapado) | `docs/03-acceso-remoto-y-seguridad.md` |
 | `crowdsec-alertas.png` | Las alertas de ese escaneo en la consola de CrowdSec | `docs/03-acceso-remoto-y-seguridad.md` |
 

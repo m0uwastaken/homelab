@@ -18,46 +18,9 @@
 
 Documentación de mi homelab: un servidor en casa, montado en buena parte con hardware reciclado.
 
-> **Novedades (26 de noviembre – 2 de diciembre de 2026).** **duberr ya busca el castellano él solo, hasta agotar todas las fuentes, y Homarr estrena estética.**
-> - **[duberr](docs/15-servicios-propios.md#duberr-el-audio-en-castellano)** persigue cada episodio sin castellano: busca por texto en todos los indexadores (también con el **título en español de Wikidata**), reconoce episodios sueltos, rangos y packs, pide la mejor fuente que no haya probado y descarta las que llevan horas sin semillas. Tiene además reintentos automáticos de sincronización y sabe elegir el doblaje entre dos pistas sin etiquetar comparándolas con el original.
-> - **Homarr pasa a la estética Synthwave Minimal** de mi PC (magenta neón, cian, tipografía monoespaciada), solo con CSS y dos colores del tema.
-> - **encenderr**, un servicio nuevo: enciende el PC con Wake-on-LAN desde el panel y puede pedirle que abra Claude.
-> - Y una lección de infraestructura: tras un reinicio, **Docker arrancó antes de montarse el disco de datos** y once contenedores vieron la carpeta vacía; el vigía ya detecta esa situación.
-> - Más en el [registro de cambios](CHANGELOG.md#26-de-noviembre--2-de-diciembre-de-2026-duberr-aprende-a-buscar-solo-homarr-estrena-estética-y-el-pc-se-enciende-desde-el-panel) y en [Homarr](docs/05-panel-homarr.md#estética-synthwave-minimal-2-dic).
+<p align="center"><a href="docs/05-panel-homarr.md"><img src="images/homarr-synthwave.png" alt="Tablero de Homarr: el panel central del homelab"></a></p>
 
-<p align="center"><a href="docs/05-panel-homarr.md#estética-synthwave-minimal-2-dic"><img src="images/homarr-synthwave.png" alt="Homarr con la estética Synthwave Minimal" width="640"></a><br><sub>El tablero de Homarr con la nueva estética (2 de diciembre). Los nombres de indexadores y trackers y los títulos de las descargas están difuminados.</sub></p>
-
-> **Novedades (17–19 de noviembre de 2026).** **moubot, el chat del homelab, ahora piensa con IA gratuita y consulta por su cuenta.**
-> - Un servicio nuevo, **FreeLLMAPI**, junta los niveles gratuitos de Groq, Google, NVIDIA y OpenRouter en una sola API, con relevo automático.
-> - moubot consulta el estado, los logs y **mi propia documentación** (indexada en el servidor), recuerda las conversaciones y elige solo el modo según lo que le pidas: consultar, leer archivos, razonar o hacer un cambio.
-> - Además, **Jackett vuelve a funcionar**: el puente SOCKS5 interno cortaba las conexiones y con el proxy en modo HTTP se arregló.
-> - Más en el [registro de cambios](CHANGELOG.md#1719-de-noviembre-de-2026-moubot-crece-ia-gratuita-y-jackett-arreglado) y en [Agentes](docs/16-agentes.md#moubot-el-chat-del-homelab).
-
-> **Novedades (19 de noviembre de 2026).** **AdGuard Home ya reparte también el DHCP**: el router del operador no deja cambiar sus DNS, así que le apagué el DHCP y ahora lo hace el servidor.
-> - Cada aparato que se conecta recibe solo la IP, la puerta de enlace y el **DNS con bloqueo de anuncios**, sin configurar nada a mano en móviles, tablets ni ordenadores.
-> - Para que sea seguro, el servidor pasó a tener una **IP estática de verdad** (antes era solo una reserva del router) y AdGuard a ejecutarse en **modo host** para ver la red local.
-> - Más en el [registro de cambios](CHANGELOG.md#19-de-noviembre-de-2026-adguard-home-reparte-el-dhcp).
-
-> **Novedades (11 de noviembre de 2026).** El homelab ya no solo usa software de otros: ahora tiene **sus primeros servicios desarrollados por mí** (*vibecodeados* con Claude Code), que por ahora son herramientas personales y tendrán su propio repo más adelante.
-> - **[subrr](docs/15-servicios-propios.md#subrr-subtítulos-traducidos)** traduce los subtítulos que ya traen mis series y películas, cuando Bazarr no encuentra ninguno en castellano.
-> - **[duberr](docs/15-servicios-propios.md#duberr-el-audio-en-castellano)** busca el audio en castellano y lo mezcla con la mejor imagen disponible.
-> - **[querr](docs/15-servicios-propios.md#querr-qué-te-apetece-comer-wip)** (WIP, un proyecto en pareja) busca qué pedir a domicilio; por ahora está chungo por cómo las cadenas llevan sus APIs.
-> - **[Agentes](docs/16-agentes.md)** (en desarrollo): un vigía sin IA que avisa al móvil cuando algo falla, y Claude solo para diagnosticar cuando hace falta.
-
-<table>
-  <tr>
-    <td align="center"><a href="docs/15-servicios-propios.md#duberr-el-audio-en-castellano"><img src="images/duberr-biblioteca.jpg" alt="Biblioteca de duberr" width="400"></a><br><sub><b>duberr:</b> la biblioteca, episodio a episodio</sub></td>
-    <td align="center"><a href="docs/15-servicios-propios.md#duberr-el-audio-en-castellano"><img src="images/duberr-ajustes.jpg" alt="Ajustes de duberr" width="400"></a><br><sub><b>duberr:</b> ajustes de sincronización y mezcla</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="docs/15-servicios-propios.md#subrr-subtítulos-traducidos"><img src="images/subrr-serie.jpg" alt="Ficha de una serie en subrr" width="400"></a><br><sub><b>subrr:</b> la ficha de una serie</sub></td>
-    <td align="center"><a href="docs/15-servicios-propios.md#subrr-subtítulos-traducidos"><img src="images/subrr-motores.jpg" alt="Motores de traducción de subrr" width="400"></a><br><sub><b>subrr:</b> los motores de traducción</sub></td>
-  </tr>
-</table>
-
-<p align="center"><a href="docs/05-panel-homarr.md"><img src="images/homarr-escritorio.png" alt="Tablero de Homarr: el panel central del homelab"></a></p>
-
-<p align="center"><b>El panel central del homelab, en Homarr.</b> Las dos máquinas, los bloqueos de CrowdSec, las notificaciones, las gráficas del servidor y todas las apps con su punto de estado, en una sola pantalla.<br><sub>Las alertas de seguridad son de mis propias pruebas con escáneres web. Algunos datos están tapados.</sub></p>
+<p align="center"><b>El panel central del homelab, en Homarr.</b> Las dos máquinas, los bloqueos de CrowdSec, las gráficas del servidor y todas las apps con su punto de estado, en una sola pantalla.<br><sub>Captura de diciembre de 2026. Algunos datos están tapados.</sub></p>
 
 ## Por qué lo monté
 
@@ -72,7 +35,7 @@ Empezó como una prueba en Docker Desktop sobre mi PC con Windows y desde el 31 
 | Fase | Qué | Estado |
 |---|---|---|
 | 0 | Servicios en Docker Desktop (Windows) | ✅ Cumplió su papel; retirada el 30-oct |
-| 1 | Servidor dedicado: OptiPlex + Ubuntu Server + Docker | ✅ En marcha desde el 31-oct: discos en su sitio, RAM ampliada a 16 GB y 29 contenedores |
+| 1 | Servidor dedicado: OptiPlex + Ubuntu Server + Docker | ✅ En marcha desde el 31-oct: RAM ampliada a 16 GB, disco de datos de 10 TB y 41 contenedores |
 | 2 | NAS, archivos personales y más servicios | Idea |
 
 ## Menos hardware, más rendimiento
@@ -85,26 +48,21 @@ Sobre el papel, la mudanza fue un *downgrade*: de un Ryzen 5 5600 con 16 GB a un
 | Transcodificar vídeo | Con el procesador | Con la gráfica integrada (Quick Sync): el procesador, libre |
 | Archivos nuevos en Jellyfin | Al siguiente escaneo | Al momento |
 | Disponibilidad | Mientras el PC estuviera encendido | 24/7, en una máquina dedicada |
-| Recursos | 21 contenedores con el PC al 83 % de RAM | 21 contenedores cabían en 8 GB; hoy **29 contenedores usan solo 4,6 GiB** de los 16 GB a los que amplié la RAM |
+| Recursos | 21 contenedores con el PC al 83 % de RAM | 21 contenedores cabían en 8 GB; hoy **41 contenedores usan unos 7 GiB** de los 16 GB a los que amplié la RAM |
 
 > **Y lo mejor no sale en la tabla:** después de una semana con mi ordenador personal encendido día y noche, sufriendo con todos los contenedores a cuestas, por fin lo puedo apagar.
 
 Los porqués, la prueba previa y cómo fue la mudanza: más en [Servidor](docs/08-servidor-nuevo.md#por-qué-no-es-un-paso-atrás).
 
-### Novedades (2 y 3 de noviembre de 2026)
+## Novedades
 
-- **[CrowdSec](docs/03-acceso-remoto-y-seguridad.md#crowdsec-bloqueo-automático-2-nov):** Caddy bloquea automáticamente las IPs que atacan. Lo probé lanzando un escáner contra mi propio dominio: el filtro por país lo paró en la puerta y CrowdSec lo marcó como malicioso.
-- **[El socket de Docker, en solo lectura](docs/03-acceso-remoto-y-seguridad.md#el-socket-de-docker-en-solo-lectura-2-nov):** Beszel ve los contenedores a través de un proxy, pero ya no podría tocarlos.
-- **[Homarr reorganizado](docs/05-panel-homarr.md#cómo-está-ahora-3-nov)** con un panel de CrowdSec: las alertas de la captura las provoqué yo con escáneres web contra mi propio dominio.
-- **[La primera noche completa de copias](docs/12-copias-de-seguridad.md#la-primera-noche-completa-2-nov):** configuraciones, fotos, archivos y la copia cifrada, todas correctas.
-
-Del 31 de octubre y el 1 de noviembre: el [servidor asentado](docs/08-servidor-nuevo.md#después-de-la-mudanza-asentar-el-servidor-31-oct) (RAM a 16 GB y 46,4 GiB recuperados al volver a unir los hardlinks), [copias de seguridad](docs/12-copias-de-seguridad.md) dentro y fuera de casa, [fotos y archivos](docs/13-fotos-y-archivos.md) con Immich y Nextcloud, [Claude Code en el servidor](docs/08-servidor-nuevo.md#claude-code-en-el-servidor) y [la tele LG](docs/02-reproduccion-multimedia.md#la-tele-lg-que-dejó-de-cargar-1-nov), que había dejado de cargar Jellyfin, arreglada.
-
-Del 30–31 de octubre: la [mudanza al OptiPlex](docs/08-servidor-nuevo.md#la-mudanza-3031-de-octubre), Quick Sync en Jellyfin, [AdGuard Home](docs/11-dns-adguard-home.md) y Homepage retirado.
+- **Diciembre:** Docker ya [espera al disco de datos](CHANGELOG.md#326-de-diciembre-de-2026-arranque-en-orden-y-avisos-con-prioridad) al arrancar, los avisos tienen un panel propio con prioridades, [Homarr estrena estética](docs/05-panel-homarr.md#estética-synthwave-minimal-2-dic) y **encenderr** enciende el PC desde el panel.
+- **Finales de noviembre:** la biblioteca se muda a un [disco de 10 TB](docs/08-servidor-nuevo.md#discos-y-su-papel) y [duberr](docs/15-servicios-propios.md#duberr-el-audio-en-castellano) aprende a buscar el castellano él solo.
+- **Mediados de noviembre:** [AdGuard Home reparte el DHCP](docs/11-dns-adguard-home.md) y toda la casa tiene bloqueo de anuncios; llegan los primeros [servicios propios](docs/15-servicios-propios.md) y los [agentes](docs/16-agentes.md).
 
 El historial completo, con cómo era cada parte antes, está en el [registro de cambios](CHANGELOG.md).
 
-_Última actualización: 11 de noviembre de 2026._
+_Última actualización: 29 de diciembre de 2026._
 
 ## Índice
 
@@ -113,6 +71,7 @@ _Última actualización: 11 de noviembre de 2026._
   - [Acceso desde fuera de casa: dos puertas](#acceso-desde-fuera-de-casa-dos-puertas)
 - [Hardware](#hardware)
 - [Servicios](#servicios)
+  - [Los que he hecho yo](#los-que-he-hecho-yo)
 - [Jellyfin](#jellyfin-reproducción-multimedia)
 - [Panel: Homarr](#panel-homarr)
 - [Monitorización: Beszel](#monitorización-beszel)
@@ -158,7 +117,7 @@ flowchart LR
 | Red interna de Docker | `172.30.0.0/24`, con Caddy en una IP fija para que Jellyfin lo reconozca como proxy |
 | Puertos abiertos | El **443** (Jellyfin a través de Caddy) y uno más para descargas. Tailscale no necesita ninguno |
 | VPN | Tailscale (WireGuard) con MagicDNS: el servidor es `homelab.<mi-red>.ts.net` |
-| DNS | AdGuard Home en el servidor, configurado a mano en cada aparato (el router del operador no deja repartirlo) |
+| DNS | AdGuard Home en el servidor, que también reparte el **DHCP**: cada aparato recibe el DNS solo, porque el router del operador no deja cambiar los suyos |
 | DNS dinámico | DuckDNS, porque el operador puede cambiar la IP pública |
 
 ### Acceso desde fuera de casa: dos puertas
@@ -169,7 +128,7 @@ flowchart LR
 ```mermaid
 flowchart LR
     FAM["Familia"] -->|"HTTPS 443"| CADDY["Caddy<br/>HTTPS automático"]
-    CADDY -->|"España, uso normal"| JF["Jellyfin"]
+    CADDY -->|"países permitidos,<br/>uso normal"| JF["Jellyfin"]
     CADDY -->|"otros países, admin, bots,<br/>IPs bloqueadas por CrowdSec"| X1["403 / 404"]
     YO["Mis aparatos<br/>con Tailscale"] -->|"WireGuard"| TS["Tailscale<br/>«homelab»"]
     TS --> APPS["Homarr · Beszel · AdGuard<br/>Home Assistant · fotos y archivos"]
@@ -191,13 +150,14 @@ Más detalle en [Acceso remoto y seguridad](docs/03-acceso-remoto-y-seguridad.md
 | Equipo | Dell OptiPlex 7060 SFF, de segunda mano |
 | CPU | Intel Core i5-8500 (6 núcleos) con gráfica UHD 630 → **Quick Sync** para transcodificar en Jellyfin |
 | RAM | 16 GB DDR4-2400 en doble canal (ampliada el 31-oct desde 8 GB; 4 ranuras, hasta 64 GB) |
-| Sistema | SSD SATA 500 GB (Crucial MX500): sistema, configuraciones y carpeta temporal de descargas |
-| Datos | HDD 1 TB CMR (Toshiba DT01ACA100) por SATA: biblioteca, descargas, fotos y archivos (396 GB usados de 916) |
-| Copias | HDD 1 TB (WD WD10EZEX) por USB: copia diaria de configuraciones, fotos y archivos |
+| Sistema | SSD SATA 500 GB (Crucial MX500): sistema y configuraciones |
+| Rápido | SSD NVMe 128 GB: bases de datos de Immich y Nextcloud, y registros de Caddy |
+| Datos | HDD 10 TB (WD Elements, sacado de su caja) por SATA: biblioteca y descargas. Desde el 23-nov, en lugar del Toshiba de 1 TB |
+| Copias | HDD 1 TB (WD) por USB: copia diaria de configuraciones, fotos y archivos |
 | Red | Gigabit por cable al switch |
 | Sistema operativo | Ubuntu Server 26.04.1 LTS + Docker |
 
-Antes de usarlos, revisé la salud de los tres discos con SMART y repartí los papeles según el resultado: el disco con el historial más dudoso es el de copias, para que si falla solo se pierda la copia y no la biblioteca. Detalle en [Servidor](docs/08-servidor-nuevo.md).
+Antes de la mudanza, revisé la salud de los tres discos que tenía con SMART y repartí los papeles según el resultado: el disco con el historial más dudoso es el de copias, para que si falla solo se pierda la copia y no la biblioteca. Detalle en [Servidor](docs/08-servidor-nuevo.md).
 
 ### Servidor anterior: mi PC (hasta el 30-oct)
 
@@ -231,13 +191,17 @@ Todo corre en contenedores con Docker Compose, salvo Tailscale, que va instalado
 | Descarga de ISOs | Gestores de biblioteca, indexadores y clientes de descarga | Descarga automatizada y biblioteca ordenada. Detalle en [su página](docs/01-descarga-de-isos.md) | Casa |
 | Panel y monitorización | **Homarr** | Panel principal (Homepage, el anterior, retirado el 31-oct) | Casa |
 | | **Beszel** | Monitorización de recursos y alertas, del servidor y del PC | Casa |
+| | **Portainer** | Gestión de contenedores desde la web | Solo Tailscale |
 | | **docker-socket-proxy** | Acceso de solo lectura a Docker, para que Beszel no necesite el socket | Solo el propio servidor |
 | | **avisos** (propio) | Notificaciones por ntfy y paneles propios para Homarr | Casa |
 | | **Vigía y agentes** (propios, en desarrollo) | Vigilancia sin IA y diagnósticos con Claude. Detalle en [su página](docs/16-agentes.md) | Solo interno |
 | Servicios propios | **subrr** | Traduce subtítulos cuando Bazarr no encuentra. Detalle en [su página](docs/15-servicios-propios.md) | Casa |
 | | **duberr** | Audio en castellano mezclado con la mejor calidad | Casa |
 | | **querr** (WIP) | Restaurantes con reparto y sus ofertas | Casa |
-| Red | **AdGuard Home** | DNS con bloqueo de anuncios y rastreadores, DoH hacia fuera | Casa |
+| | **encenderr** | Enciende el PC por Wake-on-LAN desde el panel | Casa |
+| | **moubot** | Chat para consultar y manejar el homelab desde el móvil. Detalle en [Agentes](docs/16-agentes.md) | Casa |
+| | **FreeLLMAPI** | Junta los niveles gratuitos de varios proveedores de IA en una sola API | Casa |
+| Red | **AdGuard Home** | DNS con bloqueo de anuncios y rastreadores, DoH hacia fuera, y DHCP de la casa | Casa |
 | Personal | **Immich** | Fotos, con subida automática desde el móvil | Solo Tailscale |
 | | **Nextcloud** | Archivos | Solo Tailscale |
 | Copias | **restic + rclone** | Copia cifrada fuera de casa | — |
@@ -246,6 +210,17 @@ Todo corre en contenedores con Docker Compose, salvo Tailscale, que va instalado
 | | **CrowdSec** | Detecta ataques en los registros de Caddy y Jellyfin y bloquea esas IPs en Caddy | Solo interno |
 | | **DuckDNS** | Mantiene el dominio apuntando a la IP de casa | Solo interno |
 | | **Tailscale** | VPN para todo lo demás; instalado en el sistema, no en Docker | Mis aparatos |
+
+### Los que he hecho yo
+
+<table>
+  <tr>
+    <td align="center"><a href="docs/15-servicios-propios.md#duberr-el-audio-en-castellano"><img src="images/duberr-biblioteca.jpg" alt="Biblioteca de duberr" width="400"></a><br><sub><b><a href="https://github.com/m0uwastaken/duberr">duberr</a>:</b> audio en castellano con la mejor imagen</sub></td>
+    <td align="center"><a href="docs/15-servicios-propios.md#subrr-subtítulos-traducidos"><img src="images/subrr-serie.jpg" alt="Ficha de una serie en subrr" width="400"></a><br><sub><b><a href="https://github.com/m0uwastaken/subrr">subrr</a>:</b> subtítulos traducidos cuando no los hay</sub></td>
+  </tr>
+</table>
+
+Más en [Servicios propios](docs/15-servicios-propios.md).
 
 ---
 
@@ -275,8 +250,8 @@ flowchart LR
 **Cómo está protegido**
 
 - **Usuarios:** el administrador no puede entrar desde internet, todos los usuarios están ocultos en la pantalla de inicio de sesión y el usuario externo tiene permisos mínimos y bloqueo tras 5 intentos fallidos.
-- **Caddy delante:** solo conexiones desde España, rutas de administración cerradas desde fuera y rutas típicas de bots cortadas.
-- **CrowdSec** lee los accesos de Caddy y los inicios de sesión de Jellyfin, y bloquea las IPs que escanean, buscan fallos o prueban contraseñas. Lo probé con escáneres web contra mi propio dominio: son las alertas que se ven en el panel de arriba.
+- **Caddy delante:** solo conexiones desde una lista corta de países, rutas de administración cerradas desde fuera y rutas típicas de bots cortadas.
+- **CrowdSec** lee los accesos de Caddy y los inicios de sesión de Jellyfin, y bloquea las IPs que escanean, buscan fallos o prueban contraseñas. Lo probé con escáneres web contra mi propio dominio: las alertas están en [Acceso remoto y seguridad](docs/03-acceso-remoto-y-seguridad.md#consola-web-y-prueba-con-un-escáner-3-nov).
 - **Avisos al móvil** de intentos fallidos, usuarios bloqueados y dispositivos nuevos.
 
 La biblioteca se alimenta de la [descarga de ISOs](docs/01-descarga-de-isos.md), que tiene su propia página. Más sobre Jellyfin en [Reproducción multimedia](docs/02-reproduccion-multimedia.md), y sobre su seguridad en [Acceso remoto y seguridad](docs/03-acceso-remoto-y-seguridad.md).
@@ -292,14 +267,14 @@ Es la página de inicio de mi navegador y la [captura de arriba del todo](#mi-ho
 | Columna izquierda | Todas las apps por categorías, cada una con su punto de estado |
 | Máquinas | PC y servidor con Beszel: CPU, memoria, disco, temperatura y tiempo encendido |
 | Seguridad | Panel de CrowdSec: alertas de 24 h y 7 días, IPs bloqueadas ahora y últimas alertas en castellano |
-| Notificaciones | Lo mismo que llega al móvil por ntfy |
+| Notificaciones | Lo mismo que llega al móvil por ntfy, con color según la prioridad y lo crítico fijado arriba |
 | Gráficas | CPU, memoria, disco, red y uso por contenedor del servidor |
 | Jellyfin | Quién está viendo algo y en qué aparato |
 
 Desde el 26 de octubre, **Homarr v2** es la página de inicio del homelab, y desde el 31 el único panel: **Homepage**, que se configuraba con archivos YAML, quedó retirado tras la mudanza. Homarr se configura desde la propia web, guarda las credenciales cifradas y permite un diseño distinto para PC y para móvil.
 
 - **Integraciones por nombre de contenedor** (`http://jellyfin:8096`…): sobrevivieron a la mudanza sin tocar nada. Las pocas que usan la IP del servidor necesitaron abrir el cortafuegos a las redes de Docker.
-- **Tablero** con tema "aurora / glass" y CSS propio para que todo, incluidos widgets de la comunidad, tenga el mismo estilo de cristal translúcido.
+- **Tablero** con estética **Synthwave Minimal** (magenta neón, cian y tipografía monoespaciada) hecha solo con CSS propio, para que todo, incluidos los widgets de la comunidad, tenga el mismo estilo.
 - **Paneles hechos a medida** (Python) y metidos como iFrame, con fondo transparente, porque algunos widgets de serie se quedaban cortos.
 - **Estado de todo de un vistazo:** máquinas (Beszel), **alertas y bloqueos de CrowdSec**, notificaciones, reproducciones en curso y, en una columna a la izquierda, todas las apps con su punto de estado.
 
@@ -347,7 +322,7 @@ Como desde ahí se puede desarmar la alarma, lo trato como la propia alarma: **u
 ## Seguridad
 
 - **Solo Jellyfin está expuesto.** El resto de servicios solo es accesible desde casa o por **Tailscale**, sin abrir más puertos.
-- **Caddy** como única puerta de entrada: HTTPS automático, solo conexiones desde **España** (4.326 rangos de IP, actualizados cada mes), rutas de administración de Jellyfin bloqueadas desde fuera, rutas típicas de bots (`.php`, `/wp-admin`, `/.env`…) cortadas con 404 y cabeceras de seguridad (HSTS, `nosniff`). En el servidor, Caddy ya ve la IP real de cada visita.
+- **Caddy** como única puerta de entrada: HTTPS automático, **filtro por país** (listas de rangos de IP actualizadas cada mes), rutas de administración de Jellyfin bloqueadas desde fuera, rutas típicas de bots (`.php`, `/wp-admin`, `/.env`…) cortadas con 404 y cabeceras de seguridad (HSTS, `nosniff`). En el servidor, Caddy ya ve la IP real de cada visita.
 - **Usuarios de Jellyfin:** el administrador no puede entrar desde internet, todos los usuarios están ocultos en la pantalla de inicio de sesión y el usuario externo tiene permisos mínimos y bloqueo tras 5 intentos fallidos.
 - **Alertas al móvil:** intentos de acceso fallidos, usuarios bloqueados, **dispositivos nuevos** y cambios de usuarios o contraseñas.
 - **Contraseñas únicas y aleatorias en KeePassXC** para todos los servicios, renovadas otra vez tras la mudanza.
@@ -421,14 +396,16 @@ Una selección; la lista completa, con síntoma, causa y solución, está en [Pr
 - [x] **Fotos y archivos** con Immich y Nextcloud (1-nov).
 - [x] **Seguridad, fase 1:** CrowdSec en Caddy y docker-socket-proxy (2-nov).
 - [x] **Primeras copias automáticas**, todas correctas (2-nov).
-- [x] **Primeros servicios propios:** subrr y duberr (herramientas personales, con repo propio más adelante) y querr, en WIP (11-nov).
+- [x] **Primeros servicios propios:** subrr y duberr (cada uno con su propio repo) y querr, en WIP (11-nov).
 - [ ] **Agentes:** activar el supervisor y el triaje con IA, y un informe semanal (en desarrollo).
 - [ ] **Resolver los cortes USB** del disco de copias.
 - [ ] **Restauración de prueba** de la copia cifrada.
 - [ ] **Limpiar un bloqueador sobrante de CrowdSec**, y otros flecos menores del 2-nov.
 - [ ] **Avisos de seguridad de Jellyfin:** su clave de API da error 401.
 - [ ] **Refresco de los canales de TV en directo**, que está fallando.
-- [ ] **Ampliar el almacenamiento** en el Black Friday, y la copia fuera de casa de fotos y archivos.
+- [x] **Ampliar el almacenamiento:** disco de datos de 10 TB (23-nov).
+- [x] **Docker espera a los discos** al arrancar (3-dic).
+- [ ] **Copia fuera de casa** de fotos y archivos.
 - [ ] **Desinstalar Docker Desktop del PC** tras una semana estable.
 - [ ] **Versionar la configuración en git** (compose, Caddyfile, scripts), sin claves.
 - [ ] **Homarr:** diseño para móvil e integración con Home Assistant.
